@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Message for Cicilux</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #16030b, #650d25, #092d21);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+nav {
+    padding: 22px 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    font: bold 13px Arial;
+}
+
+.container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 38px 22px;
+    border: 1px solid gold;
+    border-radius: 25px;
+    background: #16040bbd;
+    box-shadow: 0 0 35px #ff174455;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    color: gold;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: pink;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+p {
+    font: 16px/1.9 Arial;
+    margin: 15px 0;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, gold, orange);
+    color: #250a10;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#secret {
+    display: none;
+    color: #ffd6df;
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid gold;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.signature {
+    color: gold;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+footer {
+    color: gold;
+    padding: 20px;
+    font: 11px Arial;
+    letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="container">
+
+<div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1>A SPECIAL MESSAGE</h1>
+
+    <h2>Dear Cicilux</h2>
+
+    <p>
+        Christmas is a beautiful time
+        to appreciate wonderful people.
+    </p>
+
+    <p>
+        I wish you happiness, peace,
+        success and unforgettable memories.
+    </p>
+
+    <p>
+        Thank you for being a wonderful
+        friend. Keep shining and smiling!
+    </p>
+  
+    <button>
+        <a href="page 3.html"> special gift </a>
+    </button>
+
+
+
+
+    <div id="secret">
+        Cicilux ❤️<br><br>
+        You deserve happiness and beautiful
+        moments. May your Christmas be
+        as special as your friendship.
+        <br><br>
+        From Cyber Hussaini 🎄
+    </div>
+
+  
+
+    <div class="signature">
+        Yours sincerely,<br>
+        HUSSAINI ❤️ Muhammad
+    </div>
+
+</div>
+</div>
+
+<footer>
+    A LITTLE MESSAGE FROM HUSSAINI
+</footer>
+
+<script>
+function showMessage() {
+
+    let message = document.getElementById("secret");
+
+    if (message.style.display === "block") {
+        message.style.display = "none";
+    } else {
+        message.style.display = "block";
+    }
+
+}
+</script>
+
+</body>
+</html>
+
+         

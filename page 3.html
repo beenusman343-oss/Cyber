@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Christmas Wishes for Cicilux</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #031b15, #075438, #351c08);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    padding: 22px 10px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    font: bold 13px Arial;
+}
+
+.container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 22px;
+    border: 1px solid gold;
+    border-radius: 25px;
+    background: #041d16cc;
+    box-shadow: 0 0 35px #ffd70055;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tree {
+    font-size: 65px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px gold; }
+    to { text-shadow: 0 0 30px gold; }
+}
+
+h1 {
+    color: gold;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: pink;
+    margin: 20px 0;
+}
+
+p {
+    font: 16px/1.9 Arial;
+    margin: 15px 0;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, gold, orange);
+    color: #193326;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#finalMessage {
+    display: none;
+    color: gold;
+    margin-top: 25px;
+    padding: 18px;
+    border: 1px solid gold;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.signature {
+    color: gold;
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+footer {
+    color: gold;
+    padding: 20px;
+    font: 11px Arial;
+    letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="container">
+
+<div class="card">
+
+    <div class="tree">🎄</div>
+
+    <h1>MY CHRISTMAS WISHES</h1>
+
+    <h2>For You, Cicilux ❤️</h2>
+
+    <p>
+        May your Christmas be filled
+        with happiness, peace and love.
+    </p>
+
+    <p>
+        May God bless you with wisdom,
+        success, good health and endless joy.
+    </p>
+ 
+
+    <p>
+        May your dreams come true,
+        and may every new day bring
+        beautiful opportunities.
+    </p>
+
+    <button onclick="showFinal()">
+       special massage  🎁
+    </button>
+
+    <div id="finalMessage">
+        Merry Christmas, Cicilux! ❤️<br><br>
+        Keep shining, keep smiling,
+        and never stop believing in yourself.<br><br>
+        Best wishes from Hussaini.
+        🎄✨
+    </div>
+
+    <div class="signature">
+        WITH BEST WISHES,<br>
+        HUSSAINI ❤️ Muhammad
+    </div>
+  <p>
+
+    
+    <button>
+        <a href="page 4.html">Last page </a>
+    </button>
+
+  </p>
+</div>
+</div>
+
+<footer>
+    CHRISTMAS 2026 • MADE FOR CICILUX
+</footer>
+
+<script>
+function showFinal() {
+
+    let msg = document.getElementById("finalMessage");
+
+    if (msg.style.display === "block") {
+        msg.style.display = "none";
+    } else {
+        msg.style.display = "block";
+    }
+
+}
+  
+
+</script>
+
+</body>
+</html>
+       
